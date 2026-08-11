@@ -42,6 +42,7 @@ org/devworks/company/ReverseInteger.class
 org/devworks/string/RemoveDuplicates.class
 org/devworks/arrays/TwoSum.class
 org/devworks/string/ReverseString.class
+org/devworks/stream/ReverseWord.class
 org/devworks/sdesheet/arraystring/GroupAnagramTogetherBySorting.class
 org/devworks/arrays/LargestElement.class
 org/devworks/stream/Employee.class
@@ -99,10 +100,12 @@ org/devworks/string/CountVowel.class
 org/devworks/company/BuzzProblem.class
 org/devworks/core/FunctionalInterfaceTest.class
 org/devworks/imp/MergeTwoSortedArrays.class
+org/devworks/stream/SecondLargestFrequency.class
 org/devworks/eds/HighestSalary.class
 org/devworks/designpattern/factory/PaymentFactory.class
 org/devworks/stream/Department.class
 org/devworks/stream/Shipment.class
+org/devworks/arrays/MedianTwoSortedArrays.class
 org/devworks/stream/ShipmentSort.class
 org/devworks/company/ReturnMonthName.class
 org/devworks/sdesheet/arraystring/GroupAnagramTogetherByFrequency.class
