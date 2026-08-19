@@ -1,6 +1,5 @@
 package org.devworks.arrays;
 
-
 import java.util.Arrays;
 import java.util.List;
 import java.util.stream.Collectors;
@@ -30,9 +29,8 @@ public class MedianTwoSortedArrays {
       arr[k++] = nums2[j++];
     }
 
-    List<Integer> collect = Arrays.stream(arr)
-            .mapToObj(Integer::valueOf)
-            .collect(Collectors.toList());
+    List<Integer> collect =
+        Arrays.stream(arr).mapToObj(Integer::valueOf).collect(Collectors.toList());
 
     System.out.println("Merged Array: " + collect);
 
@@ -48,15 +46,16 @@ public class MedianTwoSortedArrays {
       int a = (arr.length / 2) - 1;
       int b = a + 1;
 
-//      System.out.println("Index1 value " + collect.get(a));
-//      System.out.println("Index2 value " + collect.get(b));
+      //      System.out.println("Index1 value " + collect.get(a));
+      //      System.out.println("Index2 value " + collect.get(b));
 
       // Bug 3 Fix: Cast to double to prevent integer truncation
       median = (double) (collect.get(a) + collect.get(b)) / 2.0;
     }
 
-    //System.out.println("Median: " + median);
+    // System.out.println("Median: " + median);
   }
+
   public static void main(String[] args) {
     int[] nums1 = {1, 2}, nums2 = {3, 4};
     findMedianSortedArrays(nums1, nums2);

@@ -1,6 +1,7 @@
 org/devworks/Employee.class
 org/devworks/hashmap/FrequencyCounter.class
 org/devworks/string/ReverseWordsInString.class
+org/devworks/arrays/MaximumProductSubarray.class
 org/devworks/sorting/SecondMax.class
 org/devworks/thread/CompletableFutureDemo.class
 org/devworks/string/Equals.class
@@ -28,6 +29,7 @@ org/devworks/string/ValidPalindrome.class
 org/devworks/imp/ThreeSumBruteForce.class
 org/devworks/string/WordsInString.class
 org/devworks/imp/LRUCache$Node.class
+org/devworks/arrays/ContainsDuplicateII.class
 org/devworks/string/RhymicWords.class
 org/devworks/arrays/FreqEachElementInArray.class
 org/devworks/designpattern/factory/Payment.class
@@ -53,6 +55,7 @@ org/devworks/company/JackProblem.class
 org/devworks/company/Permutations.class
 org/devworks/company/PositionOfStudent.class
 org/devworks/string/FirstCap.class
+org/devworks/arrays/ArithmeticNumber.class
 org/devworks/hashmap/FirstUnique.class
 org/devworks/string/CommonString.class
 org/devworks/string/CheckAnagramsString.class
@@ -70,6 +73,7 @@ org/devworks/sorting/Employee$2.class
 org/devworks/string/LargestSubstring.class
 org/devworks/stream/FrequencyCount.class
 org/devworks/thread/SequencePrinting.class
+org/devworks/stream/DepartmentWiseEmployee.class
 org/devworks/string/RoughWork.class
 org/devworks/exceptionHandling/ExceptionHandlingExample.class
 org/devworks/string/RemoveSpaces.class
@@ -124,6 +128,7 @@ org/devworks/string/LengthLongestPrefix.class
 org/devworks/designpattern/strategy/NoDiscount.class
 org/devworks/arrays/ValidSubarrayOfSize3.class
 org/devworks/stream/FindDuplicate.class
+org/devworks/string/LongestCommonPrefix.class
 org/devworks/imp/LRUCache.class
 org/devworks/thread/ParallelDataFetcher.class
 org/devworks/hashmap/SortByValueStream.class
