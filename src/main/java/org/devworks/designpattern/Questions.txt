@@ -1,0 +1,48 @@
+Pattern 1: Games & Ordering Systems (Similar to Deck of Cards)
+These questions test enum design, Comparable/Comparator usage, state evaluation, and rule-based logic.
+
+Tic-Tac-Toe / Connect Four
+
+Core Concept: Grid representation, turn management, and checking for winning conditions after each move.
+
+Parking Lot System
+
+Core Concept: Object hierarchy (Vehicle types: Motorcycle, Car, Bus) matching with spot types (Compact, Large), assigning spots, and calculating parking fees.
+
+Snake and Ladder / Monopoly
+
+Core Concept: Board entity, dice rolling logic, player state transitions, and special cell actions (ladders/snakes).
+
+Chess / Checkers
+
+Core Concept: Polymorphic piece movement logic (Piece interface with Knight, Rook, etc.), board boundary checks, and turn validation.
+
+Pattern 2: Resource Management & State Tracking (Similar to Inventory)
+These questions test tracking available vs. reserved units, handling concurrent updates, and maintaining transaction logs.
+
+Library Management System
+
+Core Concept: Tracking book copies (catalog vs. physical instances), borrowing/returning limits, user accounts, and calculating overdue fines.
+
+Hotel / Movie Theater Booking System (e.g., BookMyShow)
+
+Core Concept: Managing seat inventory, temporarily locking seats during checkout to prevent double-booking, and processing transactions.
+
+Vending Machine
+
+Core Concept: Managing physical slot inventory, state machine pattern (HasMoneyState, DispensingState), and calculating change using available coin denominations.
+
+Elevator System
+
+Core Concept: Request queuing, state management (Idle, Moving Up, Moving Down), and scheduling algorithms to process floor requests efficiently.
+
+Pattern 3: Log-Based & Event-Driven Systems
+These questions build on the transaction log pattern used in inventory management.
+
+Rate Limiter (e.g., Leaky Bucket / Token Bucket)
+
+Core Concept: Tracking request counts within time windows, handling concurrency, and rejecting excess traffic.
+
+ATM Machine
+
+Core Concept: Handling card validation, tracking cash inventory per denomination, executing atomic withdrawal operations, and transaction logging.
