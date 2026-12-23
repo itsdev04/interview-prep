@@ -1,7 +1,10 @@
 package org.devworks.hashmap;
 
 import java.util.HashMap;
+import java.util.LinkedHashMap;
 import java.util.Map;
+import java.util.function.Function;
+import java.util.stream.Collectors;
 
 public class FirstNonRepeat {
   public static char firstNonRepeating(String string) {
@@ -23,6 +26,13 @@ public class FirstNonRepeat {
 
   public static void main(String[] args) {
     String s = "Hello world !!";
+
+    //using stream
+    Character result = s.chars().mapToObj(c -> (char)c).collect(
+            Collectors.groupingBy(Function.identity(), LinkedHashMap::new,Collectors.counting())
+    ).entrySet().stream().filter(entry -> entry.getValue() == 1).findFirst().get().getKey();
+    System.out.println(result);
+
     System.out.print(firstNonRepeating(s));
   }
 }

@@ -7,6 +7,8 @@ public class ValidParentheses {
   private static boolean isValid(String s) {
     if (s == null || s.length() % 2 != 0) return false; // Odd length can never be balanced
 
+    //for the better performance we use Deque i.e Double ended queue LIFO
+    //Stack extends Vector that is in synchronised context impact poor performance.
     Deque<Character> stack = new ArrayDeque<>();
     for (char c : s.toCharArray()) {
       if (c == '(') {
@@ -15,7 +17,7 @@ public class ValidParentheses {
         stack.push('}');
       } else if (c == '[') {
         stack.push(']');
-      } else if (stack.isEmpty() || stack.pop() != c) {
+      } else if (stack.isEmpty() || stack.pop() != c) { //always isEmpty then pop
         return false;
       }
     }
